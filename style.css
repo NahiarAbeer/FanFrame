@@ -132,16 +132,22 @@ canvas {
 }
 
 @media (max-width: 850px) {
+  body {
+    padding: 16px;
+    align-items: flex-start;
+  }
+
   .app {
+    width: 100%;
     grid-template-columns: 1fr;
+    gap: 22px;
   }
 
-  .panel {
-    order: 2;
-  }
-
-  .preview {
-    order: 1;
+  canvas {
+    width: 100%;
+    max-width: 640px;
+    border-radius: 22px;
+    border-width: 6px;
   }
 }
 input[type="file"],

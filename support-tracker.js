@@ -95,3 +95,27 @@ function showTeamSupport() {
   });
 }
 showTeamSupport();
+function incrementVisitorCount() {
+  const alreadyCounted = localStorage.getItem("fanframe_visited");
+
+  if (alreadyCounted) return;
+
+  const visitorRef = database.ref("stats/totalVisitors");
+
+  visitorRef.transaction(current => {
+    return (current || 0) + 1;
+  });
+
+  localStorage.setItem("fanframe_visited", "true");
+}
+incrementVisitorCount();
+function listenVisitorCount() {
+  database.ref("stats/totalVisitors").on("value", snapshot => {
+    const count = snapshot.val() || 0;
+
+    document.getElementById("visitorCount").textContent =
+      count.toLocaleString();
+  });
+}
+
+listenVisitorCount();

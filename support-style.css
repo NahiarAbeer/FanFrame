@@ -69,3 +69,27 @@
   opacity: 0.85;
   font-size: 1rem;
 }
+.visitor-card {
+  margin-bottom: 20px;
+  padding: 24px;
+
+  text-align: center;
+
+  border-radius: 24px;
+  background: rgba(255,255,255,.18);
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255,255,255,.25);
+}
+
+.visitor-number {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.visitor-label {
+  margin-top: 8px;
+  font-size: 1rem;
+  opacity: .85;
+}
