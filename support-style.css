@@ -1,0 +1,71 @@
+.support-box {
+  margin-top: 28px;
+  padding: 24px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+  max-width: 520px;
+}
+
+.support-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 18px;
+}
+
+.support-header h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.support-total {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.support-list {
+  display: grid;
+  gap: 14px;
+}
+
+.support-item {
+  cursor: pointer;
+}
+
+.support-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 7px;
+  font-weight: 700;
+}
+
+.support-count {
+  opacity: 0.9;
+}
+
+.support-bar-bg {
+  height: 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+}
+
+.support-bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffffff, #ffe66d);
+  transition: width 0.6s ease;
+}
+
+.support-item:hover .support-bar {
+  filter: brightness(1.15);
+}
+
+.support-empty {
+  opacity: 0.85;
+  font-size: 1rem;
+}

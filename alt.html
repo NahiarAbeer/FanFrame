@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fan Tracker</title>
+  <style>
+    body {
+      font-family: Arial;
+      max-width: 500px;
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    button {
+      padding: 12px 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+    }
+
+    .brazil-btn {
+      background: #009c3b;
+      color: white;
+    }
+
+    .argentina-btn {
+      background: #74acdf;
+      color: white;
+    }
+
+    .bar-box {
+      margin-top: 25px;
+      text-align: left;
+    }
+
+    .bar-bg {
+      width: 100%;
+      height: 30px;
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 15px;
+    }
+
+    .bar {
+      height: 100%;
+      width: 0%;
+      transition: 0.4s;
+      color: white;
+      text-align: center;
+      line-height: 30px;
+      font-weight: bold;
+    }
+
+    #brazilBar {
+      background: #009c3b;
+    }
+
+    #argentinaBar {
+      background: #74acdf;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Fan Tracker</h1>
+
+  <button class="brazil-btn" onclick="vote('brazil')">🇧🇷 Brazil Fan</button>
+  <button class="argentina-btn" onclick="vote('argentina')">🇦🇷 Argentina Fan</button>
+
+  <div class="bar-box">
+    <h3>Brazil: <span id="brazilCount">0</span></h3>
+    <div class="bar-bg">
+      <div id="brazilBar" class="bar">0%</div>
+    </div>
+
+    <h3>Argentina: <span id="argentinaCount">0</span></h3>
+    <div class="bar-bg">
+      <div id="argentinaBar" class="bar">0%</div>
+    </div>
+  </div>
+
+  <script>
+    let brazil = 0;
+    let argentina = 0;
+
+    function vote(team) {
+      if (team === "brazil") brazil++;
+      if (team === "argentina") argentina++;
+
+      updateBars();
+    }
+
+    function updateBars() {
+      let total = brazil + argentina;
+
+      let brazilPercent = total === 0 ? 0 : Math.round((brazil / total) * 100);
+      let argentinaPercent = total === 0 ? 0 : Math.round((argentina / total) * 100);
+
+      document.getElementById("brazilCount").innerText = brazil;
+      document.getElementById("argentinaCount").innerText = argentina;
+
+      document.getElementById("brazilBar").style.width = brazilPercent + "%";
+      document.getElementById("argentinaBar").style.width = argentinaPercent + "%";
+
+      document.getElementById("brazilBar").innerText = brazilPercent + "%";
+      document.getElementById("argentinaBar").innerText = argentinaPercent + "%";
+    }
+  </script>
+
+</body>
+</html>

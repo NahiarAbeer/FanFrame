@@ -45,6 +45,10 @@ photoInput.addEventListener("change", e => {
 
     userPhoto.onload = () => {
       drawFinalImage();
+
+      if (typeof addTeamSupport === "function") {
+        addTeamSupport();
+      }
     };
 
     userPhoto.src = event.target.result;

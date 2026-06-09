@@ -10,37 +10,51 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="FanFrame - FIFA World Cup 2026 Photo Frames">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="support-style.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.4.0/color-thief.min.js"></script>
     <!-- <script src="script.js" defer></script> -->
 </head>
 
 <body>
+
     <div class="app">
         <div class="panel">
-    <img class="site-logo" src="official logo.png" alt="FIFA World Cup 26 logo">
-    <h1>Choose Your Frame</h1>
-    <p>Select a frame, upload your photo, then download.</p>
-
-    <select id="frameSelect">
-        <option value="frames/brazil.png">Brazil</option>
-        <option value="frames/argentina.png">Argentina</option>
-        <option value="frames/portugal.png">Portugal</option>
-        <option value="frames/france.png">France</option>
-        <option value="frames/england.png">England</option>
-        <option value="frames/netherlands.png">Netherlands</option>
-        <option value="frames/spain.png">Spain</option>
-        <option value="frames/germany.png">Germany</option>
-    </select>
-
-    <input type="file" id="photoInput" accept="image/*">
-
-    <button onclick="downloadImage()">Download</button>
-</div>
+            <img class="site-logo" src="official logo.png" alt="FIFA World Cup 26 logo">
+            <h1>Choose Your Frame</h1>
+            <p>Select a frame, upload your photo, then download.</p>
+            <select id="frameSelect">
+                <option value="frames/brazil.png">Brazil</option>
+                <option value="frames/argentina.png">Argentina</option>
+                <option value="frames/portugal.png">Portugal</option>
+                <option value="frames/france.png">France</option>
+                <option value="frames/england.png">England</option>
+                <option value="frames/netherlands.png">Netherlands</option>
+                <option value="frames/spain.png">Spain</option>
+                <option value="frames/germany.png">Germany</option>
+            </select>
+            <input type="file" id="photoInput" accept="image/*">
+            <button onclick="downloadImage()">Download</button>
+        </div>
         <div class="preview">
             <canvas id="canvas"></canvas>
         </div>
+        <div class="support-box">
+            <div class="support-header">
+                <h2>Team supporters</h2>
+                <span id="supportTotal" class="support-total">0 total</span>
+            </div>
+
+            <div id="supportStats" class="support-list">
+                <p class="support-empty">Loading...</p>
+            </div>
+        </div>
+    </div>
     </div>
 
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+    <script src="support-tracker.js"></script>
     <script src="script.js"></script>
     <script src="theme.js"></script>
 </body>
