@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FanFrame</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FanFrame - FIFA World Cup 2026 Photo Frames">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.4.0/color-thief.min.js"></script>
+    <!-- <script src="script.js" defer></script> -->
+</head>
+
+<body>
+    <div class="app">
+        <div class="panel">
+    <img class="site-logo" src="official logo.png" alt="FIFA World Cup 26 logo">
+    <h1>Choose Your Frame</h1>
+    <p>Select a frame, upload your photo, then download.</p>
+
+    <select id="frameSelect">
+        <option value="frames/brazil.png">Brazil</option>
+        <option value="frames/argentina.png">Argentina</option>
+        <option value="frames/portugal.png">Portugal</option>
+        <option value="frames/france.png">France</option>
+        <option value="frames/england.png">England</option>
+        <option value="frames/netherlands.png">Netherlands</option>
+        <option value="frames/spain.png">Spain</option>
+        <option value="frames/germany.png">Germany</option>
+    </select>
+
+    <input type="file" id="photoInput" accept="image/*">
+
+    <button onclick="downloadImage()">Download</button>
+</div>
+        <div class="preview">
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+</body>
+
+</html>

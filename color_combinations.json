@@ -1,0 +1,514 @@
+{
+    "argentina": {
+        "file": "argentina.png",
+        "dominant_color": {
+            "name": "darkslategray",
+            "hex": "#192c42",
+            "rgb": {
+                "r": 25,
+                "g": 44,
+                "b": 66
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "darkslategray",
+                "hex": "#192c42",
+                "rgb": {
+                    "r": 25,
+                    "g": 44,
+                    "b": 66
+                }
+            },
+            {
+                "id": 2,
+                "name": "wheat",
+                "hex": "#e1c8b1",
+                "rgb": {
+                    "r": 225,
+                    "g": 200,
+                    "b": 177
+                }
+            },
+            {
+                "id": 3,
+                "name": "mediumaquamarine",
+                "hex": "#6ebac2",
+                "rgb": {
+                    "r": 110,
+                    "g": 186,
+                    "b": 194
+                }
+            },
+            {
+                "id": 4,
+                "name": "steelblue",
+                "hex": "#4598c1",
+                "rgb": {
+                    "r": 69,
+                    "g": 152,
+                    "b": 193
+                }
+            },
+            {
+                "id": 5,
+                "name": "dimgray",
+                "hex": "#608369",
+                "rgb": {
+                    "r": 96,
+                    "g": 131,
+                    "b": 105
+                }
+            }
+        ]
+    },
+    "brazil": {
+        "file": "brazil.png",
+        "dominant_color": {
+            "name": "goldenrod",
+            "hex": "#f1c62d",
+            "rgb": {
+                "r": 241,
+                "g": 198,
+                "b": 45
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "goldenrod",
+                "hex": "#f1c62d",
+                "rgb": {
+                    "r": 241,
+                    "g": 198,
+                    "b": 45
+                }
+            },
+            {
+                "id": 2,
+                "name": "darkslategray",
+                "hex": "#0f493e",
+                "rgb": {
+                    "r": 15,
+                    "g": 73,
+                    "b": 62
+                }
+            },
+            {
+                "id": 3,
+                "name": "sienna",
+                "hex": "#8d6128",
+                "rgb": {
+                    "r": 141,
+                    "g": 97,
+                    "b": 40
+                }
+            },
+            {
+                "id": 4,
+                "name": "mediumseagreen",
+                "hex": "#60b970",
+                "rgb": {
+                    "r": 96,
+                    "g": 185,
+                    "b": 112
+                }
+            },
+            {
+                "id": 5,
+                "name": "darkcyan",
+                "hex": "#116aaf",
+                "rgb": {
+                    "r": 17,
+                    "g": 106,
+                    "b": 175
+                }
+            }
+        ]
+    },
+    "england": {
+        "file": "england.png",
+        "dominant_color": {
+            "name": "midnightblue",
+            "hex": "#121e3a",
+            "rgb": {
+                "r": 18,
+                "g": 30,
+                "b": 58
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "midnightblue",
+                "hex": "#121e3a",
+                "rgb": {
+                    "r": 18,
+                    "g": 30,
+                    "b": 58
+                }
+            },
+            {
+                "id": 2,
+                "name": "brown",
+                "hex": "#b0342d",
+                "rgb": {
+                    "r": 176,
+                    "g": 52,
+                    "b": 45
+                }
+            },
+            {
+                "id": 3,
+                "name": "gainsboro",
+                "hex": "#eae4e1",
+                "rgb": {
+                    "r": 234,
+                    "g": 228,
+                    "b": 225
+                }
+            },
+            {
+                "id": 4,
+                "name": "darksalmon",
+                "hex": "#db9a72",
+                "rgb": {
+                    "r": 219,
+                    "g": 154,
+                    "b": 114
+                }
+            },
+            {
+                "id": 5,
+                "name": "darkgray",
+                "hex": "#c1aaad",
+                "rgb": {
+                    "r": 193,
+                    "g": 170,
+                    "b": 173
+                }
+            }
+        ]
+    },
+    "france": {
+        "file": "france.png",
+        "dominant_color": {
+            "name": "darkslategray",
+            "hex": "#212e51",
+            "rgb": {
+                "r": 33,
+                "g": 46,
+                "b": 81
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "darkslategray",
+                "hex": "#212e51",
+                "rgb": {
+                    "r": 33,
+                    "g": 46,
+                    "b": 81
+                }
+            },
+            {
+                "id": 2,
+                "name": "burlywood",
+                "hex": "#e2b683",
+                "rgb": {
+                    "r": 226,
+                    "g": 182,
+                    "b": 131
+                }
+            },
+            {
+                "id": 3,
+                "name": "firebrick",
+                "hex": "#d1151b",
+                "rgb": {
+                    "r": 209,
+                    "g": 21,
+                    "b": 27
+                }
+            },
+            {
+                "id": 4,
+                "name": "steelblue",
+                "hex": "#1f56b2",
+                "rgb": {
+                    "r": 31,
+                    "g": 86,
+                    "b": 178
+                }
+            },
+            {
+                "id": 5,
+                "name": "darkgray",
+                "hex": "#8ca5c5",
+                "rgb": {
+                    "r": 140,
+                    "g": 165,
+                    "b": 197
+                }
+            }
+        ]
+    },
+    "germany": {
+        "file": "germany.png",
+        "dominant_color": {
+            "name": "sandybrown",
+            "hex": "#ec9959",
+            "rgb": {
+                "r": 236,
+                "g": 153,
+                "b": 89
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "sandybrown",
+                "hex": "#ec9959",
+                "rgb": {
+                    "r": 236,
+                    "g": 153,
+                    "b": 89
+                }
+            },
+            {
+                "id": 2,
+                "name": "black",
+                "hex": "#16120f",
+                "rgb": {
+                    "r": 22,
+                    "g": 18,
+                    "b": 15
+                }
+            },
+            {
+                "id": 3,
+                "name": "darkseagreen",
+                "hex": "#80ab5c",
+                "rgb": {
+                    "r": 128,
+                    "g": 171,
+                    "b": 92
+                }
+            },
+            {
+                "id": 4,
+                "name": "sienna",
+                "hex": "#964f36",
+                "rgb": {
+                    "r": 150,
+                    "g": 79,
+                    "b": 54
+                }
+            },
+            {
+                "id": 5,
+                "name": "gray",
+                "hex": "#858285",
+                "rgb": {
+                    "r": 133,
+                    "g": 130,
+                    "b": 133
+                }
+            }
+        ]
+    },
+    "netherlands": {
+        "file": "netherlands.png",
+        "dominant_color": {
+            "name": "chocolate",
+            "hex": "#e26719",
+            "rgb": {
+                "r": 226,
+                "g": 103,
+                "b": 25
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "chocolate",
+                "hex": "#e26719",
+                "rgb": {
+                    "r": 226,
+                    "g": 103,
+                    "b": 25
+                }
+            },
+            {
+                "id": 2,
+                "name": "black",
+                "hex": "#281816",
+                "rgb": {
+                    "r": 40,
+                    "g": 24,
+                    "b": 22
+                }
+            },
+            {
+                "id": 3,
+                "name": "wheat",
+                "hex": "#eed6bd",
+                "rgb": {
+                    "r": 238,
+                    "g": 214,
+                    "b": 189
+                }
+            },
+            {
+                "id": 4,
+                "name": "darkred",
+                "hex": "#a50e06",
+                "rgb": {
+                    "r": 165,
+                    "g": 14,
+                    "b": 6
+                }
+            },
+            {
+                "id": 5,
+                "name": "rosybrown",
+                "hex": "#caa091",
+                "rgb": {
+                    "r": 202,
+                    "g": 160,
+                    "b": 145
+                }
+            }
+        ]
+    },
+    "portugal": {
+        "file": "portugal.png",
+        "dominant_color": {
+            "name": "black",
+            "hex": "#142915",
+            "rgb": {
+                "r": 20,
+                "g": 41,
+                "b": 21
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "black",
+                "hex": "#142915",
+                "rgb": {
+                    "r": 20,
+                    "g": 41,
+                    "b": 21
+                }
+            },
+            {
+                "id": 2,
+                "name": "firebrick",
+                "hex": "#b22314",
+                "rgb": {
+                    "r": 178,
+                    "g": 35,
+                    "b": 20
+                }
+            },
+            {
+                "id": 3,
+                "name": "sandybrown",
+                "hex": "#ebbb67",
+                "rgb": {
+                    "r": 235,
+                    "g": 187,
+                    "b": 103
+                }
+            },
+            {
+                "id": 4,
+                "name": "maroon",
+                "hex": "#651d10",
+                "rgb": {
+                    "r": 101,
+                    "g": 29,
+                    "b": 16
+                }
+            },
+            {
+                "id": 5,
+                "name": "rosybrown",
+                "hex": "#9f878f",
+                "rgb": {
+                    "r": 159,
+                    "g": 135,
+                    "b": 143
+                }
+            }
+        ]
+    },
+    "spain": {
+        "file": "spain.png",
+        "dominant_color": {
+            "name": "goldenrod",
+            "hex": "#f6c02e",
+            "rgb": {
+                "r": 246,
+                "g": 192,
+                "b": 46
+            }
+        },
+        "color_combination": [
+            {
+                "id": 1,
+                "name": "goldenrod",
+                "hex": "#f6c02e",
+                "rgb": {
+                    "r": 246,
+                    "g": 192,
+                    "b": 46
+                }
+            },
+            {
+                "id": 2,
+                "name": "brown",
+                "hex": "#991e18",
+                "rgb": {
+                    "r": 153,
+                    "g": 30,
+                    "b": 24
+                }
+            },
+            {
+                "id": 3,
+                "name": "black",
+                "hex": "#2a1711",
+                "rgb": {
+                    "r": 42,
+                    "g": 23,
+                    "b": 17
+                }
+            },
+            {
+                "id": 4,
+                "name": "orangered",
+                "hex": "#e53a23",
+                "rgb": {
+                    "r": 229,
+                    "g": 58,
+                    "b": 35
+                }
+            },
+            {
+                "id": 5,
+                "name": "rosybrown",
+                "hex": "#c18a8d",
+                "rgb": {
+                    "r": 193,
+                    "g": 138,
+                    "b": 141
+                }
+            }
+        ]
+    }
+}
