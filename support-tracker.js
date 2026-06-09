@@ -21,18 +21,41 @@ if (!firebase.apps.length) {
 const database = firebase.database();
 const supportStatsElements = document.querySelectorAll("#supportStats");
 const supportStats = supportStatsElements[0];
-const totalSupporters = document.getElementById("totalSupporters");
+const supportTotal = document.getElementById("supportTotal");
+const visitorCountElements = document.querySelectorAll("#visitorCount");
+const visitorCount = visitorCountElements[0];
+const visitorStorageKey = "fanframe_visited";
 
 supportStatsElements.forEach((element, index) => {
   if (index > 0) {
     const duplicateSection = element.closest(".support-card, .support-box");
+
     if (duplicateSection) {
       duplicateSection.remove();
     } else {
       element.remove();
     }
+
     console.warn("Removed duplicate Team Supporters section.");
   }
+});
+
+visitorCountElements.forEach((element, index) => {
+  if (index > 0) {
+    const duplicateSection = element.closest(".visitor-card");
+
+    if (duplicateSection) {
+      duplicateSection.remove();
+    } else {
+      element.remove();
+    }
+
+    console.warn("Removed duplicate visitor counter section.");
+  }
+});
+
+database.ref(".info/connected").on("value", snapshot => {
+  console.log("Firebase Realtime Database connected:", snapshot.val() === true);
 });
 
 function getSelectedTeamName() {
@@ -60,30 +83,36 @@ function addTeamSupport() {
 }
 
 function showTeamSupport() {
+  if (!supportStats) {
+    console.warn("Team Supporters UI target was not found.");
+    return;
+  }
+
   database.ref("teamSupport").on("value", snapshot => {
     const data = snapshot.val() || {};
+    const entries = Object.entries(data).sort((a, b) => Number(b[1] || 0) - Number(a[1] || 0));
+    const total = entries.reduce((sum, [, count]) => sum + Number(count || 0), 0);
 
-    const entries = Object.entries(data).sort((a, b) => b[1] - a[1]);
-    const total = entries.reduce((sum, [, count]) => sum + count, 0);
+    console.log("Team support data received:", data);
 
-    document.getElementById("supportTotal").textContent =
-      `${total} total supporter${total !== 1 ? "s" : ""}`;
-
-    supportStats.innerHTML = "";
+    if (supportTotal) {
+      supportTotal.textContent = `${total} total supporter${total !== 1 ? "s" : ""}`;
+    }
 
     if (entries.length === 0) {
       supportStats.innerHTML = `<p class="support-empty">No supporters yet. Be the first!</p>`;
       return;
     }
 
-    entries.forEach(([team, count]) => {
-      const percent = total > 0 ? Math.round((count / total) * 100) : 0;
+    supportStats.innerHTML = entries.map(([team, count]) => {
+      const numericCount = Number(count || 0);
+      const percent = total > 0 ? Math.round((numericCount / total) * 100) : 0;
 
-      supportStats.innerHTML += `
-        <div class="support-item" title="${team}: ${count} supporters">
+      return `
+        <div class="support-item" title="${team}: ${numericCount} supporters">
           <div class="support-top">
             <span>${team}</span>
-            <span class="support-count">${count} · ${percent}%</span>
+            <span class="support-count">${numericCount} - ${percent}%</span>
           </div>
 
           <div class="support-bar-bg">
@@ -91,31 +120,59 @@ function showTeamSupport() {
           </div>
         </div>
       `;
-    });
+    }).join("");
+  }, error => {
+    console.error("Team support listener failed:", error);
+    supportStats.innerHTML = `<p class="support-empty">Could not load supporters.</p>`;
   });
 }
-showTeamSupport();
-function incrementVisitorCount() {
-  const alreadyCounted = localStorage.getItem("fanframe_visited");
 
-  if (alreadyCounted) return;
+function incrementVisitorCount() {
+  if (!visitorCount) {
+    console.warn("Visitor counter UI target was not found.");
+    return;
+  }
+
+  if (localStorage.getItem(visitorStorageKey)) {
+    console.log("Visitor already counted on this browser.");
+    return;
+  }
 
   const visitorRef = database.ref("stats/totalVisitors");
 
+  console.log("Incrementing total visitor count.");
+
   visitorRef.transaction(current => {
     return (current || 0) + 1;
+  }).then(result => {
+    if (result.committed) {
+      localStorage.setItem(visitorStorageKey, "true");
+      console.log("Visitor count updated:", result.snapshot.val());
+    } else {
+      console.warn("Visitor count transaction was not committed.");
+    }
+  }).catch(error => {
+    console.error("Visitor count update failed:", error);
   });
-
-  localStorage.setItem("fanframe_visited", "true");
 }
-incrementVisitorCount();
+
 function listenVisitorCount() {
-  database.ref("stats/totalVisitors").on("value", snapshot => {
-    const count = snapshot.val() || 0;
+  if (!visitorCount) {
+    console.warn("Visitor counter UI target was not found.");
+    return;
+  }
 
-    document.getElementById("visitorCount").textContent =
-      count.toLocaleString();
+  database.ref("stats/totalVisitors").on("value", snapshot => {
+    const count = Number(snapshot.val() || 0);
+
+    visitorCount.textContent = count.toLocaleString();
+    console.log("Visitor count received:", count);
+  }, error => {
+    console.error("Visitor count listener failed:", error);
+    visitorCount.textContent = "0";
   });
 }
 
+showTeamSupport();
+incrementVisitorCount();
 listenVisitorCount();
